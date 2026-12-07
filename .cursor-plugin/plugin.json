@@ -1,0 +1,34 @@
+{
+  "name": "qstate",
+  "displayName": "qstate",
+  "version": "1.0.0",
+  "description": "Post-quantum notary receipts (ML-DSA-87 + SLH-DSA, paid per call in USDC over x402) and non-custodial swap quotes with an unsigned transaction for your own wallet, from the qstate MCP server.",
+  "author": {
+    "name": "Tensorust LLC",
+    "email": "mattbusel@tensorust.com",
+    "url": "https://qstate.tensorust.com/"
+  },
+  "homepage": "https://qstate.tensorust.com/",
+  "repository": "https://github.com/Mattbusel/qstate-cursor-plugin",
+  "license": "MIT",
+  "logo": "assets/logo.png",
+  "category": "integrations",
+  "keywords": [
+    "qstate",
+    "post-quantum",
+    "ml-dsa",
+    "slh-dsa",
+    "notary",
+    "receipts",
+    "x402",
+    "swap",
+    "crypto",
+    "mcp"
+  ],
+  "tags": [
+    "post-quantum",
+    "crypto",
+    "mcp"
+  ],
+  "mcpServers": "./mcp.json"
+}

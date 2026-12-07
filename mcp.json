@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "qstate": {
+      "type": "http",
+      "url": "https://qstate.tensorust.com/api/mcp"
+    }
+  }
+}
